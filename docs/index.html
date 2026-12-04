@@ -41,7 +41,7 @@
         <p class="hero__tag" data-i18n="hero.tag">Torrents. Einfach. Schnell.</p>
         <p class="lead" data-i18n="hero.lead">Der Torrent-Client für Windows mit dem Esel, der anpackt: schlanker Rust-Kern, VPN-Schutz per Schalter, Zeitplan und Transferlimit – ohne Werbung und ohne Tracking.</p>
         <div class="hero__cta">
-          <a class="btn btn--go" href="https://github.com/RootShello/donkload/releases/latest/download/Donkload-Setup-1.0.1-64bit.exe" data-dl="setup-64">
+          <a class="btn btn--go" href="https://github.com/RootShello/donkload/releases/latest/download/Donkload-Setup-1.1.0-64bit.exe" data-dl="setup-64">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <span data-i18n="hero.dl">Für Windows herunterladen</span> <small>64-Bit</small></a>
           <a class="btn" href="#download" data-i18n="hero.more">Alle Versionen</a>
@@ -99,20 +99,20 @@
 <section class="band" id="download">
   <div class="wrap">
     <h2 data-i18n="d.title">Donkload herunterladen</h2>
-    <p class="lead" data-i18n="d.lead">Version 1.0.1 · Für fast alle PCs ist die 64-Bit-Version richtig.</p>
+    <p class="lead" data-i18n="d.lead">Version 1.1.0 · Für fast alle PCs ist die 64-Bit-Version richtig.</p>
     <div class="dl__grid">
       <div class="dlcard dlcard--main">
         <span class="dlcard__badge" data-i18n="d.rec">Empfohlen</span>
         <h3>Windows 64-Bit</h3>
         <p class="meta"><span data-i18n="d.installer">Installer</span> · <span data-size="setup-64">–</span></p>
-        <a class="btn btn--go" href="https://github.com/RootShello/donkload/releases/latest/download/Donkload-Setup-1.0.1-64bit.exe" data-dl="setup-64"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="d.get">Herunterladen</span></a>
+        <a class="btn btn--go" href="https://github.com/RootShello/donkload/releases/latest/download/Donkload-Setup-1.1.0-64bit.exe" data-dl="setup-64"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="d.get">Herunterladen</span></a>
         <div class="hash"><b>SHA-256</b><span data-hash="setup-64">–</span></div>
         <p class="portable"><span data-i18n="d.portable">Ohne Installation:</span> <a href="https://github.com/RootShello/donkload/releases/latest/download/Donkload-64bit.exe" data-dl="portable-64">Donkload-64bit.exe</a> <span data-size="portable-64"></span></p>
       </div>
       <div class="dlcard">
         <h3>Windows 32-Bit</h3>
         <p class="meta"><span data-i18n="d.installer">Installer</span> · <span data-size="setup-32">–</span> · <span data-i18n="d.old">für ältere PCs</span></p>
-        <a class="btn" href="https://github.com/RootShello/donkload/releases/latest/download/Donkload-Setup-1.0.1-32bit.exe" data-dl="setup-32"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="d.get">Herunterladen</span></a>
+        <a class="btn" href="https://github.com/RootShello/donkload/releases/latest/download/Donkload-Setup-1.1.0-32bit.exe" data-dl="setup-32"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="d.get">Herunterladen</span></a>
         <div class="hash"><b>SHA-256</b><span data-hash="setup-32">–</span></div>
         <p class="portable"><span data-i18n="d.portable">Ohne Installation:</span> <a href="https://github.com/RootShello/donkload/releases/latest/download/Donkload-32bit.exe" data-dl="portable-32">Donkload-32bit.exe</a> <span data-size="portable-32"></span></p>
       </div>
@@ -132,7 +132,7 @@
     <h2 data-i18n="q.title">Häufige Fragen</h2>
     <div class="faq">
       <details><summary data-i18n="q1.q">Welche Version brauche ich – 64 oder 32 Bit?</summary><div class="a" data-i18n="q1.a">Fast alle PCs der letzten zehn Jahre haben 64-Bit-Windows. Nachsehen kannst du unter Einstellungen → System → Info → „Systemtyp“. Steht dort „32-Bit-Betriebssystem“, nimm die 32-Bit-Version.</div></details>
-      <details><summary data-i18n="q2.q">Warum warnt Windows beim Installieren?</summary><div class="a" data-i18n="q2.a">Windows SmartScreen warnt bei Programmen, die noch nicht digital signiert sind oder selten heruntergeladen wurden. Mit „Weitere Informationen“ → „Trotzdem ausführen“ geht es weiter. Ob die Datei unverändert ist, zeigt die SHA-256-Prüfsumme oben – in PowerShell: <code>Get-FileHash Donkload-Setup-1.0.1-64bit.exe</code></div></details>
+      <details><summary data-i18n="q2.q">Warum warnt Windows beim Installieren?</summary><div class="a" data-i18n="q2.a">Windows SmartScreen warnt bei Programmen, die noch nicht digital signiert sind oder selten heruntergeladen wurden. Mit „Weitere Informationen“ → „Trotzdem ausführen“ geht es weiter. Ob die Datei unverändert ist, zeigt die SHA-256-Prüfsumme oben – in PowerShell: <code>Get-FileHash Donkload-Setup-1.1.0-64bit.exe</code></div></details>
       <details><summary data-i18n="q3.q">Wie funktioniert der VPN-Schutz?</summary><div class="a" data-i18n="q3.a">Starte dein VPN wie gewohnt (z. B. Mullvad). In Donkload unter Einstellungen → Proxy &amp; VPN den Schalter „VPN-Schutz“ einschalten. Donkload erkennt den VPN-Adapter automatisch und lädt nur, solange er verbunden ist. Reißt die Verbindung ab, hält Donkload sofort alles an und macht danach von selbst weiter. Ist der Schalter aus, lädt Donkload ganz normal.</div></details>
       <details><summary data-i18n="q4.q">Verschlüsselt Donkload meine Verbindungen?</summary><div class="a" data-i18n="q4.a">Die BitTorrent-eigene Protokoll-Verschlüsselung unterstützt Donkload nicht – sie tarnt nur den Datenverkehr und verbirgt deine IP nicht. Für echten Schutz verschlüsselt ein VPN den gesamten Verkehr; der VPN-Schutz in Donkload sorgt dafür, dass nichts ohne VPN läuft.</div></details>
       <details><summary data-i18n="q5.q">Sammelt Donkload Daten über mich?</summary><div class="a" data-i18n="q5.a">Nein. Es gibt keine Telemetrie, kein Konto und keine Werbung. Die Länderflaggen kommen aus einer eingebauten Datenbank – dafür wird keine Adresse an fremde Dienste geschickt.</div></details>
@@ -146,6 +146,15 @@
   <div class="wrap">
     <h2 data-i18n="c.title">Was ist neu?</h2>
     <div class="log">
+      <h3>Version 1.1.0 <time datetime="2026-12-04">04.12.2026</time></h3>
+      <ul data-i18n="c.list.1.1.0">
+        <li>Donkload Player eingebaut: spielt fast alle Formate (MKV, HEVC, DTS, Untertitel) – schon während des Downloads</li>
+        <li>Vorspulen lädt die gewünschte Stelle zuerst</li>
+        <li>Abspielen per Rechtsklick, ▶ im Reiter „Dateien“ oder Doppelklick</li>
+        <li>Donkload Remote: Downloads vom Handy steuern – starten, pausieren, hinzufügen, Limits, Videos ansehen</li>
+        <li>Neue Einstellungsseite „Fernzugriff“ mit QR-Code, Passwort und Sperre nach Fehlversuchen</li>
+        <li>Build mit Fortschrittsanzeige</li>
+      </ul>
       <h3>Version 1.0.1 <time datetime="2026-12-04">04.12.2026</time></h3>
       <ul data-i18n="c.list.1.0.1">
         <li>Länderflaggen im Reiter „Peers“ – ohne Abfrage fremder Dienste</li>

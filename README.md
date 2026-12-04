@@ -37,6 +37,8 @@ Donkload ist ein Torrent-Client für Windows. Er lädt Dateien über das BitTorr
 | | |
 |---|---|
 | ⚡ **Schnell** | Schlanker Rust-Kern. Im Test: 264 MB in rund 10 Sekunden, mehrere Torrents gleichzeitig mit über 30 MB/s. |
+| 🎬 **Donkload Player** | Eingebauter Player für praktisch alle Formate (MKV, HEVC, DTS, Untertitel). Filme laufen schon während des Downloads – die gerade gezeigte Stelle wird zuerst geladen. |
+| 📱 **Donkload Remote** | Downloads vom Handy aus steuern: starten, pausieren, hinzufügen, Limits setzen, Videos ansehen. HTTPS, Passwort und Sperre nach Fehlversuchen. |
 | 🛡️ **VPN-Schutz (Kill-Switch)** | Per Schalter: Donkload lädt nur, solange dein VPN verbunden ist, und hält sofort an, wenn es abreißt. Ausgeschaltet läuft alles normal. |
 | 🌐 **Proxy** | SOCKS5-Proxy mit Zugangsdaten. Ist er nicht erreichbar, lädt Donkload ohne Proxy weiter und sagt dir das. |
 | 🏳️ **Länderflaggen** | Im Reiter „Peers“ zeigt eine Flagge das Land jedes Peers. IP-Adressen werden auf Wunsch unkenntlich angezeigt (z. B. `193.116.•••.•••`). |
@@ -59,8 +61,8 @@ Donkload ist ein Torrent-Client für Windows. Er lädt Dateien über das BitTorr
 **Systemvoraussetzungen:** Windows 10 oder 11 (64 oder 32 Bit). Microsoft Edge WebView2 ist auf Windows 10/11 bereits vorhanden.
 
 1. **Herunterladen:** Öffne die [neueste Version](https://github.com/RootShello/donkload/releases/latest) und lade herunter:
-   - `Donkload-Setup-1.0.1-64bit.exe` – für fast alle PCs ✅
-   - `Donkload-Setup-1.0.1-32bit.exe` – nur für 32-Bit-Windows
+   - `Donkload-Setup-1.1.0-64bit.exe` – für fast alle PCs ✅
+   - `Donkload-Setup-1.1.0-32bit.exe` – nur für 32-Bit-Windows
    - *Ohne Installation:* `Donkload-64bit.exe` bzw. `Donkload-32bit.exe` einfach starten.
 
    > Nicht sicher, welche Version? *Einstellungen → System → Info → Systemtyp.* Steht dort „64-Bit-Betriebssystem“, nimm 64 Bit.
@@ -76,12 +78,22 @@ Donkload ist ein Torrent-Client für Windows. Er lädt Dateien über das BitTorr
 **Prüfsumme kontrollieren (optional):** In PowerShell im Download-Ordner:
 
 ```powershell
-Get-FileHash .\Donkload-Setup-1.0.1-64bit.exe -Algorithm SHA256
+Get-FileHash .\Donkload-Setup-1.1.0-64bit.exe -Algorithm SHA256
 ```
 
 Der Wert muss mit dem Eintrag in [`SHA256SUMS.txt`](https://github.com/RootShello/donkload/releases/latest/download/SHA256SUMS.txt) übereinstimmen.
 
 **Deinstallieren:** Windows-Einstellungen → Apps → Installierte Apps → *Donkload* → Deinstallieren. Auf Wunsch werden dabei auch die Einstellungen gelöscht – deine Downloads bleiben immer erhalten.
+
+### Handy-Fernzugriff einrichten
+
+1. **Einstellungen → Fernzugriff** → Passwort festlegen (mindestens 10 Zeichen).
+2. Schalter **Fernzugriff** einschalten → **Übernehmen**. Fragt die Windows-Firewall, auf **Zulassen** klicken.
+3. Mit dem Handy (im selben WLAN) den QR-Code scannen oder die angezeigte Adresse `https://…:8642` öffnen.
+4. Die Zertifikatswarnung einmalig bestätigen (**Erweitert → Weiter**) – Donkload nutzt ein eigenes Zertifikat, die Verbindung ist trotzdem verschlüsselt.
+5. Anmelden und im Browser-Menü **„Zum Startbildschirm hinzufügen“** wählen.
+
+Von unterwegs: im Router eine Portfreigabe (TCP 8642 an deinen PC) einrichten und am besten einen DynDNS-Namen eintragen. Noch sicherer ist ein privates VPN wie Tailscale.
 
 ### VPN-Schutz einrichten
 
@@ -130,6 +142,8 @@ Donkload is a torrent client for Windows. It downloads files over the BitTorrent
 | | |
 |---|---|
 | ⚡ **Fast** | Lean Rust core. In testing: 264 MB in about 10 seconds, several torrents at once at over 30 MB/s. |
+| 🎬 **Donkload Player** | Built-in player for practically every format (MKV, HEVC, DTS, subtitles). Movies play while they are still downloading – the part you are watching is fetched first. |
+| 📱 **Donkload Remote** | Control downloads from your phone: start, pause, add, set limits, watch videos. HTTPS, password and lockout after failed attempts. |
 | 🛡️ **VPN protection (kill switch)** | One switch: Donkload only transfers while your VPN is connected and stops instantly if it drops. When off, everything runs normally. |
 | 🌐 **Proxy** | SOCKS5 proxy with authentication. If it is unreachable, Donkload carries on without it and tells you. |
 | 🏳️ **Country flags** | The Peers tab shows each peer’s country flag. IP addresses can be masked (e.g. `193.116.•••.•••`). |
@@ -152,8 +166,8 @@ Donkload is a torrent client for Windows. It downloads files over the BitTorrent
 **Requirements:** Windows 10 or 11 (64 or 32 bit). Microsoft Edge WebView2 is already included in Windows 10/11.
 
 1. **Download:** Open the [latest release](https://github.com/RootShello/donkload/releases/latest) and get:
-   - `Donkload-Setup-1.0.1-64bit.exe` – for almost every PC ✅
-   - `Donkload-Setup-1.0.1-32bit.exe` – 32-bit Windows only
+   - `Donkload-Setup-1.1.0-64bit.exe` – for almost every PC ✅
+   - `Donkload-Setup-1.1.0-32bit.exe` – 32-bit Windows only
    - *No installation:* just run `Donkload-64bit.exe` or `Donkload-32bit.exe`.
 
    > Not sure which one? *Settings → System → About → System type.* If it says “64-bit operating system”, take 64 bit.
@@ -169,12 +183,22 @@ Donkload is a torrent client for Windows. It downloads files over the BitTorrent
 **Verify the checksum (optional):** in PowerShell, in your download folder:
 
 ```powershell
-Get-FileHash .\Donkload-Setup-1.0.1-64bit.exe -Algorithm SHA256
+Get-FileHash .\Donkload-Setup-1.1.0-64bit.exe -Algorithm SHA256
 ```
 
 The value must match the entry in [`SHA256SUMS.txt`](https://github.com/RootShello/donkload/releases/latest/download/SHA256SUMS.txt).
 
 **Uninstall:** Windows Settings → Apps → Installed apps → *Donkload* → Uninstall. You can choose to remove your settings too – your downloads are always kept.
+
+### Setting up phone remote access
+
+1. **Settings → Remote Access** → set a password (at least 10 characters).
+2. Turn on **Remote access** → **Apply**. If Windows Firewall asks, click **Allow**.
+3. On your phone (same Wi-Fi), scan the QR code or open the address shown, `https://…:8642`.
+4. Accept the certificate warning once (**Advanced → Proceed**) – Donkload uses its own certificate; the connection is still encrypted.
+5. Sign in and choose **“Add to Home screen”** in the browser menu.
+
+On the go: set up port forwarding in your router (TCP 8642 to your PC) and ideally use a DynDNS name. A private VPN such as Tailscale is even safer.
 
 ### Setting up VPN protection
 
