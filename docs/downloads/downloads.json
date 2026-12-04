@@ -4,26 +4,26 @@
     {
       "id": "setup-64",
       "file": "Donkload-Setup-1.0.0-64bit.exe",
-      "size": 15493120,
-      "sha256": "21b98be5225560b8d24600f5c1989790e345b5824cb671e245e098f4dfe2be38"
+      "size": 18259456,
+      "sha256": "5ac1c7b6ba0051aafdc0b35d3404e7bda9d780ce653801c68f2e6e60dd417a59"
     },
     {
       "id": "setup-32",
       "file": "Donkload-Setup-1.0.0-32bit.exe",
-      "size": 14345728,
-      "sha256": "80451b28204cb82cccc0da2f474e1687aab1216c81d68b8f3465fa9cc642b711"
+      "size": 17107968,
+      "sha256": "13dc99711cf5dc6aac012e69d39c11bfc38f1d6b46781e81a2a4b534b36309c4"
     },
     {
       "id": "portable-64",
       "file": "Donkload-64bit.exe",
-      "size": 11664896,
-      "sha256": "576996b4aada9b0f63e700f8d38342fa8ecb0f78365fc1d0454a153de9452665"
+      "size": 14431232,
+      "sha256": "0d4c9531f76f5c0d629fc13272c1ed825381f5a207992900896acbf7ee6335ba"
     },
     {
       "id": "portable-32",
       "file": "Donkload-32bit.exe",
-      "size": 10791936,
-      "sha256": "ac73fc727f6af8d0931ac85d7014a8a64df3fa5f76ecad3bd89f199d76f14fc0"
+      "size": 13554176,
+      "sha256": "25ee067ac8b0f2b4ba76e42a0d85db665383def83df768fceb11d59010b57b88"
     }
   ]
 }
