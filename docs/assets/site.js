@@ -1,0 +1,107 @@
+/* Donkload-Webseite: Sprache (DE/EN mit Flaggen), Screenshots, Download-Infos */
+{
+  const EN = {
+    'nav.features': 'Features', 'nav.screens': 'Screenshots', 'nav.download': 'Download', 'nav.faq': 'FAQ',
+    'hero.tag': 'Torrents. Simple. Fast.',
+    'hero.lead': 'The Windows torrent client with a donkey that gets things done: a lean Rust core, VPN protection at the flip of a switch, scheduler and transfer cap – no ads and no tracking.',
+    'hero.dl': 'Download for Windows', 'hero.more': 'All versions',
+    'fact.win': 'Windows 10 and 11', 'fact.lang': 'English and German', 'fact.ads': 'No ads, no tracking',
+    'f.title': 'Everything a torrent client needs',
+    'f.lead': 'The settings follow the uTorrent layout – just tidier. Every option actually works.',
+    'f1.t': 'Fast Rust core', 'f1.d': 'Built on the librqbit engine. In testing: 264 MB in about 10 seconds, several torrents at once at over 30 MB/s.',
+    'f2.t': 'VPN protection switch', 'f2.d': 'When on, Donkload only transfers while your VPN is connected and stops instantly if it drops. When off, everything runs normally.',
+    'f3.t': 'Proxy and country flags', 'f3.d': 'SOCKS5 proxy with a reachability check. The Peers tab shows each peer’s country flag – and can mask IP addresses.',
+    'f4.t': 'Scheduler and transfer cap', 'f4.d': 'For every hour of the week: full speed, limited, off or seeding only. Plus a monthly cap that brakes in time.',
+    'f5.t': 'Automation', 'f5.d': 'Watch folder for .torrent files, move completed downloads, labels by file extension and run a program on completion.',
+    'f6.t': 'No tracking', 'f6.d': 'Donkload sends no usage, statistics or advertising data. No account, no ads – everything stays on your PC.',
+    'f7.t': 'Feels at home', 'f7.d': 'Dark and light design, English and German, system tray, boss key, file association for .torrent and magnet links.',
+    'f8.t': '64 and 32 bit', 'f8.d': 'Installers for both systems, plus portable versions that run without installing.',
+    's.title': 'This is Donkload', 's.t1': 'Main window', 's.t2': 'Proxy & VPN', 's.t3': 'Scheduler',
+    's.c.main': 'Download list with labels, details on trackers, peers, files and pieces.',
+    's.c.vpn': 'Proxy and VPN protection – each with its own switch.',
+    's.c.sched': 'Weekly schedule: full speed, limited, off or seeding only – hour by hour.',
+    'd.title': 'Download Donkload', 'd.lead': 'Version 1.0.0 · The 64-bit version is right for almost every PC.',
+    'd.rec': 'Recommended', 'd.installer': 'Installer', 'd.get': 'Download', 'd.portable': 'No installation:', 'd.old': 'for older PCs',
+    'r.os': 'System', 'r.osv': 'Windows 10 or 11 (64 or 32 bit)', 'r.web': 'Runtime', 'r.webv': 'Microsoft Edge WebView2 – already included in Windows 10/11',
+    'r.disk': 'Disk space', 'r.diskv': 'about 20 MB plus room for your downloads',
+    'd.smart': 'On first launch Windows may show “Windows protected your PC”. Donkload is not digitally signed yet. Click “More info”, then “Run anyway”. Feel free to check the SHA-256 checksum first.',
+    'q.title': 'Frequently asked questions',
+    'q1.q': 'Which version do I need – 64 or 32 bit?',
+    'q1.a': 'Almost every PC from the last ten years runs 64-bit Windows. Check under Settings → System → About → “System type”. If it says “32-bit operating system”, take the 32-bit version.',
+    'q2.q': 'Why does Windows warn me when installing?',
+    'q2.a': 'Windows SmartScreen warns about programs that are not digitally signed yet or rarely downloaded. Click “More info” → “Run anyway” to continue. The SHA-256 checksum above shows whether the file is unchanged – in PowerShell: <code>Get-FileHash Donkload-Setup-1.0.0-64bit.exe</code>',
+    'q3.q': 'How does VPN protection work?',
+    'q3.a': 'Start your VPN as usual (e.g. Mullvad). In Donkload, open Settings → Proxy & VPN and turn on “VPN protection”. Donkload detects the VPN adapter automatically and only transfers while it is connected. If the connection drops, Donkload stops everything at once and resumes by itself afterwards. With the switch off, Donkload downloads normally.',
+    'q4.q': 'Does Donkload encrypt my connections?',
+    'q4.a': 'Donkload does not support BitTorrent’s own protocol encryption – it only disguises traffic and does not hide your IP. For real protection a VPN encrypts all traffic; Donkload’s VPN protection makes sure nothing runs without it.',
+    'q5.q': 'Does Donkload collect data about me?',
+    'q5.a': 'No. There is no telemetry, no account and no advertising. Country flags come from a built-in database – no address is sent to any outside service.',
+    'q6.q': 'How do I uninstall Donkload?',
+    'q6.a': 'Via Windows Settings → Apps → Installed apps → Donkload → Uninstall. You can choose to remove your settings too; your downloads are always kept.',
+    'q7.q': 'What may I download with Donkload?',
+    'q7.a': 'Donkload is a tool, like a browser. Only download content you are allowed to share – for example free software, Linux distributions or freely licensed films such as the Blender open movies.',
+    'c.title': 'What’s new?',
+    'c.list': '<li>First release</li><li>uTorrent-style settings with 17 pages</li><li>VPN protection (kill switch) and SOCKS5 proxy with switches</li><li>Scheduler, transfer cap, queueing and seeding goals</li><li>Country flags and masked IP addresses in the Peers tab</li><li>Watch folder, labels by file extension, run program</li><li>Installers for 64 and 32 bit, English and German</li><li>Dark and light design</li>',
+    'l.rel': 'All versions',
+    'd.gh': 'All files and older versions are on <a href="https://github.com/RootShello/donkload/releases">GitHub Releases</a>, the checksums in <a href="https://github.com/RootShello/donkload/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a>.',
+    'l.imp': 'Legal notice', 'l.priv': 'Privacy',
+    'l.credits': 'IP geolocation in the app by DB-IP.com (CC BY 4.0) · Flags: flag-icons (MIT) · Fonts: DM Sans and Montserrat (SIL Open Font License) · Engine: librqbit (Apache 2.0)',
+  };
+  const CAP_DE = {
+    main: 'Download-Liste mit Kategorien, Details zu Trackern, Peers, Dateien und Teilen.',
+    vpn: 'Proxy und VPN-Schutz – jeweils mit eigenem Schalter.',
+    sched: 'Wochenplan: voll, gedrosselt, aus oder nur seeden – Stunde für Stunde.',
+  };
+
+  const nodes = [...document.querySelectorAll('[data-i18n]')];
+  const DE = new Map(nodes.map((n) => [n, n.innerHTML]));
+  let lang = 'de', tab = 'main';
+
+  const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch { /* egal */ } } };
+
+  function setLang(l) {
+    lang = l === 'en' ? 'en' : 'de';
+    document.documentElement.lang = lang;
+    for (const n of nodes) {
+      const k = n.dataset.i18n;
+      n.innerHTML = lang === 'en' && EN[k] != null ? EN[k] : DE.get(n);
+    }
+    document.querySelectorAll('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+    document.title = lang === 'en' ? 'Donkload – Torrent client' : 'Donkload – Torrent-Client';
+    document.querySelector('[data-shot="main"]').src = `assets/shots/main-${lang}.webp`;
+    showTab(tab);
+    store.set('donkload.lang', lang);
+  }
+
+  function showTab(t) {
+    tab = t;
+    document.querySelectorAll('[data-tab]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === t)));
+    document.getElementById('shot').src = `assets/shots/${t}-${lang}.webp`;
+    document.getElementById('shot-cap').textContent = lang === 'en' ? EN[`s.c.${t}`] : CAP_DE[t];
+  }
+
+  document.querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  const tabs = [...document.querySelectorAll('[data-tab]')];
+  tabs.forEach((b, i) => {
+    b.addEventListener('click', () => showTab(b.dataset.tab));
+    b.addEventListener('keydown', (e) => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      const n = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+      n.focus(); showTab(n.dataset.tab);
+    });
+  });
+
+  /* Download-Infos (Größe + SHA-256) aus downloads/downloads.json – wird beim Build erzeugt */
+  const fmt = (b) => (b >= 1048576 ? `${(b / 1048576).toFixed(1).replace('.', lang === 'de' ? ',' : '.')} MB` : `${Math.round(b / 1024)} KB`);
+  let info = null;
+  const fill = () => {
+    if (!info) return;
+    for (const f of info.files || []) {
+      document.querySelectorAll(`[data-size="${f.id}"]`).forEach((e) => { e.textContent = f.id.startsWith('portable') ? `(${fmt(f.size)})` : fmt(f.size); });
+      document.querySelectorAll(`[data-hash="${f.id}"]`).forEach((e) => { e.textContent = f.sha256; });
+    }
+  };
+  fetch('downloads/downloads.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { info = j; fill(); }).catch(() => {});
+  setLang(store.get('donkload.lang') || ((navigator.language || 'de').toLowerCase().startsWith('de') ? 'de' : 'en'));
+  document.querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', fill));
+}
