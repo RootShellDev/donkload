@@ -20,7 +20,7 @@
     's.c.main': 'Download list with labels, details on trackers, peers, files and pieces.',
     's.c.vpn': 'Proxy and VPN protection – each with its own switch.',
     's.c.sched': 'Weekly schedule: full speed, limited, off or seeding only – hour by hour.',
-    's.t4': 'Phone app', 's.t5': 'Remote access', 's.t6': 'Player', 'l.social': 'Donkload on social media',
+    'l.dev': 'Developed by', 's.t4': 'Phone app', 's.t5': 'Remote access', 's.t6': 'Player', 'l.social': 'Donkload on social media',
     's.c.player': 'The built-in Donkload Player – plays while still downloading. Film: Big Buck Bunny © Blender Foundation (CC BY 3.0).',
     's.c.remote': 'Donkload Remote on your phone: list with progress, files and “Play” right in the browser.',
     's.c.remoteset': 'Set up remote access: switch on, scan the QR code, done – with password and HTTPS.',

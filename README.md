@@ -250,7 +250,7 @@ Please report bugs and wishes as an [issue](https://github.com/RootShello/donklo
 
 <p align="center">
   <sub>
-    © 2026 Donkload Team ·
+    © 2026 RootShellDev ·
     Engine: <a href="https://github.com/ikatson/rqbit">librqbit</a> (Apache-2.0) ·
     IP geolocation by <a href="https://db-ip.com">DB-IP.com</a> (CC BY 4.0) ·
     Flags: <a href="https://github.com/lipis/flag-icons">flag-icons</a> (MIT) ·
