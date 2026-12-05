@@ -29,7 +29,7 @@
     'd.title': 'Download Donkload', 'd.lead': 'Version 1.1.0 · The 64-bit version is right for almost every PC.',
     'd.rec': 'Recommended', 'd.installer': 'Installer', 'd.get': 'Download', 'd.portable': 'No installation:', 'd.old': 'for older PCs',
     'r.os': 'System', 'r.osv': 'Windows 10 or 11 (64 or 32 bit)', 'r.web': 'Runtime', 'r.webv': 'Microsoft Edge WebView2 – already included in Windows 10/11',
-    'r.disk': 'Disk space', 'r.diskv': 'about 20 MB plus room for your downloads',
+    'r.disk': 'Disk space', 'r.diskv': 'about 200 MB (with player) plus room for your downloads',
     'd.smart': 'On first launch Windows may show “Windows protected your PC”. Donkload is not digitally signed yet. Click “More info”, then “Run anyway”. Feel free to check the SHA-256 checksum first.',
     'q.title': 'Frequently asked questions',
     'q1.q': 'Which version do I need – 64 or 32 bit?',
