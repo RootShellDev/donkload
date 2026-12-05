@@ -67,8 +67,8 @@ Donkload ist ein Torrent-Client für Windows. Er lädt Dateien über das BitTorr
 **Systemvoraussetzungen:** Windows 10 oder 11 (64 oder 32 Bit). Microsoft Edge WebView2 ist auf Windows 10/11 bereits vorhanden.
 
 1. **Herunterladen:** Öffne die [neueste Version](https://github.com/RootShello/donkload/releases/latest) und lade herunter:
-   - `Donkload-Setup-1.1.1-64bit.exe` – für fast alle PCs ✅
-   - `Donkload-Setup-1.1.1-32bit.exe` – nur für 32-Bit-Windows
+   - `Donkload-Setup-1.2.0-64bit.exe` – für fast alle PCs ✅
+   - `Donkload-Setup-1.2.0-32bit.exe` – nur für 32-Bit-Windows
    - *Ohne Installation:* `Donkload-64bit.exe` bzw. `Donkload-32bit.exe` einfach starten.
 
    > Nicht sicher, welche Version? *Einstellungen → System → Info → Systemtyp.* Steht dort „64-Bit-Betriebssystem“, nimm 64 Bit.
@@ -84,7 +84,7 @@ Donkload ist ein Torrent-Client für Windows. Er lädt Dateien über das BitTorr
 **Prüfsumme kontrollieren (optional):** In PowerShell im Download-Ordner:
 
 ```powershell
-Get-FileHash .\Donkload-Setup-1.1.1-64bit.exe -Algorithm SHA256
+Get-FileHash .\Donkload-Setup-1.2.0-64bit.exe -Algorithm SHA256
 ```
 
 Der Wert muss mit dem Eintrag in [`SHA256SUMS.txt`](https://github.com/RootShello/donkload/releases/latest/download/SHA256SUMS.txt) übereinstimmen.
@@ -178,8 +178,8 @@ Donkload is a torrent client for Windows. It downloads files over the BitTorrent
 **Requirements:** Windows 10 or 11 (64 or 32 bit). Microsoft Edge WebView2 is already included in Windows 10/11.
 
 1. **Download:** Open the [latest release](https://github.com/RootShello/donkload/releases/latest) and get:
-   - `Donkload-Setup-1.1.1-64bit.exe` – for almost every PC ✅
-   - `Donkload-Setup-1.1.1-32bit.exe` – 32-bit Windows only
+   - `Donkload-Setup-1.2.0-64bit.exe` – for almost every PC ✅
+   - `Donkload-Setup-1.2.0-32bit.exe` – 32-bit Windows only
    - *No installation:* just run `Donkload-64bit.exe` or `Donkload-32bit.exe`.
 
    > Not sure which one? *Settings → System → About → System type.* If it says “64-bit operating system”, take 64 bit.
@@ -195,7 +195,7 @@ Donkload is a torrent client for Windows. It downloads files over the BitTorrent
 **Verify the checksum (optional):** in PowerShell, in your download folder:
 
 ```powershell
-Get-FileHash .\Donkload-Setup-1.1.1-64bit.exe -Algorithm SHA256
+Get-FileHash .\Donkload-Setup-1.2.0-64bit.exe -Algorithm SHA256
 ```
 
 The value must match the entry in [`SHA256SUMS.txt`](https://github.com/RootShello/donkload/releases/latest/download/SHA256SUMS.txt).
