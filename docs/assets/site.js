@@ -20,6 +20,12 @@
     's.c.main': 'Download list with labels, details on trackers, peers, files and pieces.',
     's.c.vpn': 'Proxy and VPN protection – each with its own switch.',
     's.c.sched': 'Weekly schedule: full speed, limited, off or seeding only – hour by hour.',
+    's.t4': 'Phone app', 's.t5': 'Remote access', 's.t6': 'Player',
+    's.c.player': 'The built-in Donkload Player – plays while still downloading. Film: Big Buck Bunny © Blender Foundation (CC BY 3.0).',
+    's.c.remote': 'Donkload Remote on your phone: list with progress, files and “Play” right in the browser.',
+    's.c.remoteset': 'Set up remote access: switch on, scan the QR code, done – with password and HTTPS.',
+    'f9.t': 'Donkload Player', 'f9.d': 'Built-in player for almost every format – MKV, HEVC, DTS, subtitles. Movies play while still downloading; the part you watch is fetched first.',
+    'f10.t': 'Donkload Remote', 'f10.d': 'Control downloads from your phone: start, pause, add, set limits. Encrypted, with a password and lockout after failed attempts.',
     'd.title': 'Download Donkload', 'd.lead': 'Version 1.1.0 · The 64-bit version is right for almost every PC.',
     'd.rec': 'Recommended', 'd.installer': 'Installer', 'd.get': 'Download', 'd.portable': 'No installation:', 'd.old': 'for older PCs',
     'r.os': 'System', 'r.osv': 'Windows 10 or 11 (64 or 32 bit)', 'r.web': 'Runtime', 'r.webv': 'Microsoft Edge WebView2 – already included in Windows 10/11',
@@ -53,6 +59,9 @@
     main: 'Download-Liste mit Kategorien, Details zu Trackern, Peers, Dateien und Teilen.',
     vpn: 'Proxy und VPN-Schutz – jeweils mit eigenem Schalter.',
     sched: 'Wochenplan: voll, gedrosselt, aus oder nur seeden – Stunde für Stunde.',
+    player: 'Der eingebaute Donkload Player – läuft schon während des Downloads. Film: Big Buck Bunny © Blender Foundation (CC BY 3.0).',
+    remote: 'Donkload Remote auf dem Handy: Liste mit Fortschritt, Dateien und „Abspielen“ direkt im Browser.',
+    remoteset: 'Fernzugriff einrichten: Schalter an, QR-Code scannen, fertig – mit Passwort und HTTPS.',
   };
 
   const nodes = [...document.querySelectorAll('[data-i18n]')];

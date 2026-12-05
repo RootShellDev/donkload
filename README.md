@@ -55,6 +55,12 @@ Donkload ist ein Torrent-Client für Windows. Er lädt Dateien über das BitTorr
 | <img src="docs/assets/shots/light-de.webp" alt="Helles Design"> | <img src="docs/assets/shots/settings-de.webp" alt="Einstellungen"> |
 | **Proxy & VPN** | **Zeitplan** |
 | <img src="docs/assets/shots/vpn-de.webp" alt="Proxy und VPN-Schutz"> | <img src="docs/assets/shots/sched-de.webp" alt="Zeitplan"> |
+| **Donkload Player** | **Hauptfenster** |
+| <img src="docs/assets/shots/player-de.webp" alt="Donkload Player spielt Big Buck Bunny"> | <img src="docs/assets/shots/main-de.webp" alt="Donkload Hauptfenster"> |
+| **Donkload Remote (Handy)** | **Fernzugriff einrichten** |
+| <img src="docs/assets/shots/remote-de.webp" alt="Donkload Remote auf dem Handy"> | <img src="docs/assets/shots/remoteset-de.webp" alt="Einstellungen Fernzugriff mit QR-Code"> |
+
+<sub>Film im Player: *Big Buck Bunny* © Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) · peach.blender.org</sub>
 
 ### Installation
 
@@ -160,6 +166,12 @@ Donkload is a torrent client for Windows. It downloads files over the BitTorrent
 | <img src="docs/assets/shots/main-en.webp" alt="Main window"> | <img src="docs/assets/shots/settings-en.webp" alt="Settings"> |
 | **Proxy & VPN** | **Scheduler** |
 | <img src="docs/assets/shots/vpn-en.webp" alt="Proxy and VPN protection"> | <img src="docs/assets/shots/sched-en.webp" alt="Scheduler"> |
+| **Donkload Player** | **Light theme** |
+| <img src="docs/assets/shots/player-en.webp" alt="Donkload Player playing Big Buck Bunny"> | <img src="docs/assets/shots/light-en.webp" alt="Light theme"> |
+| **Donkload Remote (phone)** | **Setting up remote access** |
+| <img src="docs/assets/shots/remote-en.webp" alt="Donkload Remote on a phone"> | <img src="docs/assets/shots/remoteset-en.webp" alt="Remote access settings with QR code"> |
+
+<sub>Film in the player: *Big Buck Bunny* © Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) · peach.blender.org</sub>
 
 ### Installation
 
