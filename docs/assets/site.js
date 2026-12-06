@@ -74,6 +74,9 @@
 
   const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch { /* egal */ } } };
 
+  // In der Weihnachtszeit (assets/xmas.js) zeigt das Hauptbild die Weihnachtsedition
+  const shotFile = (t) => (t === 'main' && window.DK_XMAS ? 'xmas' : t);
+
   function setLang(l) {
     lang = l === 'en' ? 'en' : 'de';
     document.documentElement.lang = lang;
@@ -83,7 +86,7 @@
     }
     document.querySelectorAll('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
     document.title = lang === 'en' ? 'Donkload – Torrent client' : 'Donkload – Torrent-Client';
-    document.querySelector('[data-shot="main"]').src = `assets/shots/main-${lang}.webp`;
+    document.querySelector('[data-shot="main"]').src = `assets/shots/${shotFile('main')}-${lang}.webp`;
     showTab(tab);
     store.set('donkload.lang', lang);
   }
@@ -91,7 +94,7 @@
   function showTab(t) {
     tab = t;
     document.querySelectorAll('[data-tab]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === t)));
-    document.getElementById('shot').src = `assets/shots/${t}-${lang}.webp`;
+    document.getElementById('shot').src = `assets/shots/${shotFile(t)}-${lang}.webp`;
     document.getElementById('shot-cap').textContent = lang === 'en' ? EN[`s.c.${t}`] : CAP_DE[t];
   }
 

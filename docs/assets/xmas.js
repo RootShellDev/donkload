@@ -8,6 +8,7 @@
   if (q === '0' || (!season && q !== '1')) return;
   const root = document.documentElement;
   root.setAttribute('data-xmas', '');
+  window.DK_XMAS = true; // site.js zeigt dann den Screenshot der Weihnachtsedition
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   const HAT = `<svg viewBox="0 0 120 100" aria-hidden="true"><defs>
