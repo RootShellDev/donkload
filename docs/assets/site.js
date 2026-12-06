@@ -23,9 +23,9 @@
     's.c.sched': 'Weekly schedule: full speed, limited, off or seeding only – hour by hour.',
     'l.dev': 'Developed by', 's.t4': 'Phone app', 's.t5': 'Remote access', 's.t6': 'Player', 's.t7': 'Create torrent', 's.t8': 'Tracker',
     's.c.create': 'Create a torrent: pick a file or folder, add trackers with one click, start seeding right away.',
-    's.c.tracker': 'Your own tracker – by default only for torrents loaded in Donkload.',
+    's.c.tracker': 'Your own tracker – by default only for torrents you created.',
     'f11.t': 'Create torrents', 'f11.d': 'Share a file or folder: add trackers with one click, get the .torrent file and magnet link and start seeding right away.',
-    'f12.t': 'Own tracker', 'f12.d': 'Donkload as a tracker for your own torrents – optional, off by default and only for torrents you load yourself.', 'l.social': 'Donkload on social media',
+    'f12.t': 'Own tracker', 'f12.d': 'Donkload as a tracker for your own torrents – optional, off by default and only for torrents you created yourself.', 'l.social': 'Donkload on social media',
     's.c.player': 'The built-in Donkload Player – plays while still downloading. Film: Big Buck Bunny © Blender Foundation (CC BY 3.0).',
     's.c.remote': 'Donkload Remote on your phone: list with progress, files and “Play” right in the browser.',
     's.c.remoteset': 'Set up remote access: switch on, scan the QR code, done – with password and HTTPS.',
@@ -56,7 +56,7 @@
     'c.list.1.1.1': '<li>Donkload Player in Donkload colours: purple seek bar, dark control bar</li><li>Remote access closes cleanly on exit and restart</li><li>Code clean-up</li>',
     'c.list.1.2.0': '<li>Update notice: Donkload reports new versions (can be turned off)</li><li>Safer playback: only real video and audio files are opened</li><li>Remote access hardened against password guessing and overload</li><li>New automated security tests</li><li>Clean uninstall: no leftovers if you choose</li>',
     'c.list.1.2.1': '<li>Christmas edition: Santa hat, fairy lights and snow (1 Dec – 6 Jan, can be turned off)</li><li>Window size now adapts automatically to any screen (resolution, scaling, taskbar)</li><li>More compact interface, minimum size 900 × 600</li>',
-    'c.list.1.3.0': '<li>Create torrents: share a file or folder with trackers, magnet link and instant seeding</li><li>Own tracker (optional, only for torrents in Donkload)</li>',
+    'c.list.1.3.0': '<li>Create torrents: share a file or folder with trackers, magnet link and instant seeding</li><li>Own tracker (optional, only for torrents you created)</li>',
     'c.title': 'What’s new?',
     'c.list': '<li>First release</li><li>uTorrent-style settings with 17 pages</li><li>VPN protection (kill switch) and SOCKS5 proxy with switches</li><li>Scheduler, transfer cap, queueing and seeding goals</li><li>Country flags and masked IP addresses in the Peers tab</li><li>Watch folder, labels by file extension, run program</li><li>Installers for 64 and 32 bit, English and German</li><li>Dark and light design</li>',
     'l.rel': 'All versions',
@@ -72,7 +72,7 @@
     remote: 'Donkload Remote auf dem Handy: Liste mit Fortschritt, Dateien und „Abspielen“ direkt im Browser.',
     remoteset: 'Fernzugriff einrichten: Schalter an, QR-Code scannen, fertig – mit Passwort und HTTPS.',
     create: 'Torrent erstellen: Datei oder Ordner wählen, Tracker per Klick eintragen, sofort seeden.',
-    tracker: 'Der eigene Tracker – standardmäßig nur für Torrents, die in Donkload geladen sind.',
+    tracker: 'Der eigene Tracker – standardmäßig nur für Torrents, die du selbst erstellt hast.',
   };
 
   const nodes = [...document.querySelectorAll('[data-i18n]')];
