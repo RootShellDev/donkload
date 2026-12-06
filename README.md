@@ -10,14 +10,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/RootShello/donkload/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/RootShello/donkload?label=Download&color=45d61d"></a>
+  <a href="https://github.com/RootShellDev/donkload/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/RootShellDev/donkload?label=Download&color=45d61d"></a>
   <img alt="Windows 10/11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-6d1fe0">
   <img alt="64 & 32 Bit" src="https://img.shields.io/badge/64%20%26%2032%20Bit-9b30ff">
   <img alt="DE / EN" src="https://img.shields.io/badge/Sprache-DE%20%7C%20EN-9b30ff">
 </p>
 
 <p align="center">
-  🇩🇪 <a href="#-deutsch"><b>Deutsch</b></a> · 🇬🇧 <a href="#-english"><b>English</b></a> · 🌐 <a href="https://rootshello.github.io/donkload/">Webseite</a>
+  🇩🇪 <a href="#-deutsch"><b>Deutsch</b></a> · 🇬🇧 <a href="#-english"><b>English</b></a> · 🌐 <a href="https://donkload.org/">Webseite</a>
 </p>
 
 <p align="center">
@@ -39,6 +39,8 @@ Donkload ist ein Torrent-Client für Windows. Er lädt Dateien über das BitTorr
 | ⚡ **Schnell** | Schlanker Rust-Kern. Im Test: 264 MB in rund 10 Sekunden, mehrere Torrents gleichzeitig mit über 30 MB/s. |
 | 🎬 **Donkload Player** | Eingebauter Player für praktisch alle Formate (MKV, HEVC, DTS, Untertitel). Filme laufen schon während des Downloads – die gerade gezeigte Stelle wird zuerst geladen. |
 | 📱 **Donkload Remote** | Downloads vom Handy aus steuern: starten, pausieren, hinzufügen, Limits setzen, Videos ansehen. HTTPS, Passwort und Sperre nach Fehlversuchen. |
+| 🧩 **Torrents erstellen** | Datei oder Ordner teilen: Tracker per Klick eintragen, .torrent-Datei und Magnet-Link erhalten, sofort seeden. |
+| 📡 **Eigener Tracker** | Donkload als Tracker für die eigenen Torrents – optional, standardmäßig aus. |
 | 🛡️ **VPN-Schutz (Kill-Switch)** | Per Schalter: Donkload lädt nur, solange dein VPN verbunden ist, und hält sofort an, wenn es abreißt. Ausgeschaltet läuft alles normal. |
 | 🌐 **Proxy** | SOCKS5-Proxy mit Zugangsdaten. Ist er nicht erreichbar, lädt Donkload ohne Proxy weiter und sagt dir das. |
 | 🏳️ **Länderflaggen** | Im Reiter „Peers“ zeigt eine Flagge das Land jedes Peers. IP-Adressen werden auf Wunsch unkenntlich angezeigt (z. B. `193.116.•••.•••`). |
@@ -59,6 +61,8 @@ Donkload ist ein Torrent-Client für Windows. Er lädt Dateien über das BitTorr
 | <img src="docs/assets/shots/player-de.webp" alt="Donkload Player spielt Big Buck Bunny"> | <img src="docs/assets/shots/main-de.webp" alt="Donkload Hauptfenster"> |
 | **Donkload Remote (Handy)** | **Fernzugriff einrichten** |
 | <img src="docs/assets/shots/remote-de.webp" alt="Donkload Remote auf dem Handy"> | <img src="docs/assets/shots/remoteset-de.webp" alt="Einstellungen Fernzugriff mit QR-Code"> |
+| **Torrent erstellen** | **Eigener Tracker** |
+| <img src="docs/assets/shots/create-de.webp" alt="Dialog Torrent erstellen"> | <img src="docs/assets/shots/tracker-de.webp" alt="Einstellungen eigener Tracker"> |
 
 <sub>Film im Player: *Big Buck Bunny* © Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) · peach.blender.org</sub>
 
@@ -66,9 +70,9 @@ Donkload ist ein Torrent-Client für Windows. Er lädt Dateien über das BitTorr
 
 **Systemvoraussetzungen:** Windows 10 oder 11 (64 oder 32 Bit). Microsoft Edge WebView2 ist auf Windows 10/11 bereits vorhanden.
 
-1. **Herunterladen:** Öffne die [neueste Version](https://github.com/RootShello/donkload/releases/latest) und lade herunter:
-   - `Donkload-Setup-1.2.1-64bit.exe` – für fast alle PCs ✅
-   - `Donkload-Setup-1.2.1-32bit.exe` – nur für 32-Bit-Windows
+1. **Herunterladen:** Öffne die [neueste Version](https://github.com/RootShellDev/donkload/releases/latest) und lade herunter:
+   - `Donkload-Setup-1.3.0-64bit.exe` – für fast alle PCs ✅
+   - `Donkload-Setup-1.3.0-32bit.exe` – nur für 32-Bit-Windows
    - *Ohne Installation:* `Donkload-64bit.exe` bzw. `Donkload-32bit.exe` einfach starten.
 
    > Nicht sicher, welche Version? *Einstellungen → System → Info → Systemtyp.* Steht dort „64-Bit-Betriebssystem“, nimm 64 Bit.
@@ -84,10 +88,10 @@ Donkload ist ein Torrent-Client für Windows. Er lädt Dateien über das BitTorr
 **Prüfsumme kontrollieren (optional):** In PowerShell im Download-Ordner:
 
 ```powershell
-Get-FileHash .\Donkload-Setup-1.2.1-64bit.exe -Algorithm SHA256
+Get-FileHash .\Donkload-Setup-1.3.0-64bit.exe -Algorithm SHA256
 ```
 
-Der Wert muss mit dem Eintrag in [`SHA256SUMS.txt`](https://github.com/RootShello/donkload/releases/latest/download/SHA256SUMS.txt) übereinstimmen.
+Der Wert muss mit dem Eintrag in [`SHA256SUMS.txt`](https://github.com/RootShellDev/donkload/releases/latest/download/SHA256SUMS.txt) übereinstimmen.
 
 **Deinstallieren:** Windows-Einstellungen → Apps → Installierte Apps → *Donkload* → Deinstallieren. Auf Wunsch werden dabei auch die Einstellungen gelöscht – deine Downloads bleiben immer erhalten.
 
@@ -123,7 +127,7 @@ Nein. Keine Telemetrie, kein Konto, keine Werbung. Die Länderflaggen kommen aus
 
 <details><summary><b>Wo finde ich Protokolle, wenn etwas nicht klappt?</b></summary>
 
-Im Reiter **Logger** im Programm. Sollte Donkload abstürzen, steht der Grund in `%APPDATA%\org.donkload.client\crash.log` – bitte bei einem [Issue](https://github.com/RootShello/donkload/issues) anhängen.
+Im Reiter **Logger** im Programm. Sollte Donkload abstürzen, steht der Grund in `%APPDATA%\org.donkload.client\crash.log` – bitte bei einem [Issue](https://github.com/RootShellDev/donkload/issues) anhängen.
 </details>
 
 <details><summary><b>Was darf ich herunterladen?</b></summary>
@@ -133,7 +137,7 @@ Donkload ist ein Werkzeug wie ein Browser. Lade nur Inhalte, die du rechtmäßig
 
 ### Fehler melden
 
-Fehler und Wünsche bitte als [Issue](https://github.com/RootShello/donkload/issues) melden – mit Windows-Version, Donkload-Version (*Über*) und ggf. `crash.log`.
+Fehler und Wünsche bitte als [Issue](https://github.com/RootShellDev/donkload/issues) melden – mit Windows-Version, Donkload-Version (*Über*) und ggf. `crash.log`.
 
 ---
 
@@ -150,6 +154,8 @@ Donkload is a torrent client for Windows. It downloads files over the BitTorrent
 | ⚡ **Fast** | Lean Rust core. In testing: 264 MB in about 10 seconds, several torrents at once at over 30 MB/s. |
 | 🎬 **Donkload Player** | Built-in player for practically every format (MKV, HEVC, DTS, subtitles). Movies play while they are still downloading – the part you are watching is fetched first. |
 | 📱 **Donkload Remote** | Control downloads from your phone: start, pause, add, set limits, watch videos. HTTPS, password and lockout after failed attempts. |
+| 🧩 **Create torrents** | Share a file or folder: add trackers with one click, get the .torrent file and magnet link, start seeding right away. |
+| 📡 **Own tracker** | Donkload as a tracker for your own torrents – optional, off by default. |
 | 🛡️ **VPN protection (kill switch)** | One switch: Donkload only transfers while your VPN is connected and stops instantly if it drops. When off, everything runs normally. |
 | 🌐 **Proxy** | SOCKS5 proxy with authentication. If it is unreachable, Donkload carries on without it and tells you. |
 | 🏳️ **Country flags** | The Peers tab shows each peer’s country flag. IP addresses can be masked (e.g. `193.116.•••.•••`). |
@@ -170,6 +176,8 @@ Donkload is a torrent client for Windows. It downloads files over the BitTorrent
 | <img src="docs/assets/shots/player-en.webp" alt="Donkload Player playing Big Buck Bunny"> | <img src="docs/assets/shots/light-en.webp" alt="Light theme"> |
 | **Donkload Remote (phone)** | **Setting up remote access** |
 | <img src="docs/assets/shots/remote-en.webp" alt="Donkload Remote on a phone"> | <img src="docs/assets/shots/remoteset-en.webp" alt="Remote access settings with QR code"> |
+| **Create torrent** | **Own tracker** |
+| <img src="docs/assets/shots/create-en.webp" alt="Create torrent dialog"> | <img src="docs/assets/shots/tracker-en.webp" alt="Own tracker settings"> |
 
 <sub>Film in the player: *Big Buck Bunny* © Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) · peach.blender.org</sub>
 
@@ -177,9 +185,9 @@ Donkload is a torrent client for Windows. It downloads files over the BitTorrent
 
 **Requirements:** Windows 10 or 11 (64 or 32 bit). Microsoft Edge WebView2 is already included in Windows 10/11.
 
-1. **Download:** Open the [latest release](https://github.com/RootShello/donkload/releases/latest) and get:
-   - `Donkload-Setup-1.2.1-64bit.exe` – for almost every PC ✅
-   - `Donkload-Setup-1.2.1-32bit.exe` – 32-bit Windows only
+1. **Download:** Open the [latest release](https://github.com/RootShellDev/donkload/releases/latest) and get:
+   - `Donkload-Setup-1.3.0-64bit.exe` – for almost every PC ✅
+   - `Donkload-Setup-1.3.0-32bit.exe` – 32-bit Windows only
    - *No installation:* just run `Donkload-64bit.exe` or `Donkload-32bit.exe`.
 
    > Not sure which one? *Settings → System → About → System type.* If it says “64-bit operating system”, take 64 bit.
@@ -195,10 +203,10 @@ Donkload is a torrent client for Windows. It downloads files over the BitTorrent
 **Verify the checksum (optional):** in PowerShell, in your download folder:
 
 ```powershell
-Get-FileHash .\Donkload-Setup-1.2.1-64bit.exe -Algorithm SHA256
+Get-FileHash .\Donkload-Setup-1.3.0-64bit.exe -Algorithm SHA256
 ```
 
-The value must match the entry in [`SHA256SUMS.txt`](https://github.com/RootShello/donkload/releases/latest/download/SHA256SUMS.txt).
+The value must match the entry in [`SHA256SUMS.txt`](https://github.com/RootShellDev/donkload/releases/latest/download/SHA256SUMS.txt).
 
 **Uninstall:** Windows Settings → Apps → Installed apps → *Donkload* → Uninstall. You can choose to remove your settings too – your downloads are always kept.
 
@@ -234,7 +242,7 @@ No. No telemetry, no account, no advertising. Country flags come from a built-in
 
 <details><summary><b>Where do I find logs if something goes wrong?</b></summary>
 
-In the **Log** tab inside the app. If Donkload crashes, the reason is written to `%APPDATA%\org.donkload.client\crash.log` – please attach it to an [issue](https://github.com/RootShello/donkload/issues).
+In the **Log** tab inside the app. If Donkload crashes, the reason is written to `%APPDATA%\org.donkload.client\crash.log` – please attach it to an [issue](https://github.com/RootShellDev/donkload/issues).
 </details>
 
 <details><summary><b>What may I download?</b></summary>
@@ -244,7 +252,7 @@ Donkload is a tool, like a browser. Only download content you are allowed to sha
 
 ### Reporting bugs
 
-Please report bugs and wishes as an [issue](https://github.com/RootShello/donkload/issues) – with your Windows version, Donkload version (*About*) and, if available, `crash.log`.
+Please report bugs and wishes as an [issue](https://github.com/RootShellDev/donkload/issues) – with your Windows version, Donkload version (*About*) and, if available, `crash.log`.
 
 ---
 
