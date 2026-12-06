@@ -1,4 +1,4 @@
-3eb133341b3ba1ef307ea1b1f8f8623c4acc0163b6e11a049d35a673d8669db9  Donkload-Setup-1.3.0-64bit.exe
-f585a8b485c2e0443caef61208d15bec9d61d94047dfb783218bcbfef7a5ede1  Donkload-Setup-1.3.0-32bit.exe
-b4df1acde894a79d352c836c9744127171fa54402211b57dad9003ca406444d8  Donkload-64bit.exe
-66a27b5a55c9e26120fa308175d6aac2003d313a8aae9a2e3f4bf1c28eb005bf  Donkload-32bit.exe
+57d201978b8f535932dc59cbc97da4c87c0c98cb239bb7afb155fe55c5efa59d  Donkload-Setup-1.3.0-64bit.exe
+4e73b226113fcc08f0e6aa5263dbe5df476d515cbb739cc5030c411312d04af8  Donkload-Setup-1.3.0-32bit.exe
+60bb5bfabc46ccab1c93f2f9b08fb617d0ef63e789f1307bc4c3e9a0da357de5  Donkload-64bit.exe
+1540045753f5efb7c6e35c5b5fcb34acbf9ec71e813beeffcdd8306e73bf8dbf  Donkload-32bit.exe
