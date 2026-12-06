@@ -1,6 +1,7 @@
 /* Donkload-Webseite: Sprache (DE/EN mit Flaggen), Screenshots, Download-Infos */
 {
   const EN = {
+    'xmas.greet': '🎄 Merry Christmas and a happy New Year!',
     'nav.features': 'Features', 'nav.screens': 'Screenshots', 'nav.download': 'Download', 'nav.faq': 'FAQ',
     'hero.tag': 'Torrents. Simple. Fast.',
     'hero.lead': 'The Windows torrent client with a donkey that gets things done: a lean Rust core, VPN protection at the flip of a switch, scheduler and transfer cap – no ads and no tracking.',
